@@ -1,4 +1,5 @@
 /fast/target/
+/sysmon/target/
 
 *.bak
 
