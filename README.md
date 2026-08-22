@@ -41,7 +41,7 @@ Requirements:
 
 ```bash
 # 1. Clone
-git clone <your-repo-url> rust-cli-tools
+git clone https://github.com/bivekk51/rust-cli-linux rust-cli-tools
 cd rust-cli-tools
 
 # 2. Build everything (release is recommended)
