@@ -1,10 +1,15 @@
-/fast/target/
-/sysmon/target/
+# Build output (any crate in the workspace)
+target/
 
+# Editor / OS noise
 *.bak
-
+*.swp
 .DS_Store
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Local env / secrets
+.env
+.env.*
+*.key
+*.pem

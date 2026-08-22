@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+    "fast",
+    "sysmon",
+    "netwatch",
+    "diskmon",
+    "rustcli",
+]
